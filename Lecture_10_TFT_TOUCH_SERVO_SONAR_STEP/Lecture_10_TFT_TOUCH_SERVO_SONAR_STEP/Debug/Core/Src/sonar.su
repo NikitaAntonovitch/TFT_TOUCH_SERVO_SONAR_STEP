@@ -1,0 +1,6 @@
+../Core/Src/sonar.c:19:13:Sonar_DWT_Init	4	static
+../Core/Src/sonar.c:25:13:Sonar_DelayUs	24	static
+../Core/Src/sonar.c:34:13:Sonar_TriggerPulse	8	static
+../Core/Src/sonar.c:44:19:Sonar_Init	16	static
+../Core/Src/sonar.c:59:19:Sonar_ReadOnce	24	static
+../Core/Src/sonar.c:93:6:Sonar_IC_CaptureCallback	24	static

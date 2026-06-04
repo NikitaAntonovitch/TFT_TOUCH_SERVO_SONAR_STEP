@@ -1,0 +1,10 @@
+../Core/Src/xpt2046.c:66:13:XPT2046_Select	1
+../Core/Src/xpt2046.c:78:13:XPT2046_Unselect	1
+../Core/Src/xpt2046.c:82:16:XPT2046_IsPressed	1
+../Core/Src/xpt2046.c:94:17:XPT2046_ReadADC	2
+../Core/Src/xpt2046.c:121:17:XPT2046_ReadADC_Avg	2
+../Core/Src/xpt2046.c:138:17:map_u16_clamped	4
+../Core/Src/xpt2046.c:156:13:XPT2046_MapRawToScreen	1
+../Core/Src/xpt2046.c:192:6:XPT2046_Init	1
+../Core/Src/xpt2046.c:206:6:XPT2046_EXTI_Callback	2
+../Core/Src/xpt2046.c:216:6:XPT2046_Task	6

@@ -1,0 +1,15 @@
+../Core/Src/gui_screens.c:87:23:GUI_GetGlyph	16	static
+../Core/Src/gui_screens.c:119:17:GUI_TextWidth	24	static
+../Core/Src/gui_screens.c:129:13:GUI_DrawChar	48	static
+../Core/Src/gui_screens.c:153:13:GUI_DrawText	40	static
+../Core/Src/gui_screens.c:163:13:GUI_DrawTextCentered	40	static
+../Core/Src/gui_screens.c:178:13:GUI_DrawRectBorder	32	static
+../Core/Src/gui_screens.c:186:13:GUI_DrawButton	48	static
+../Core/Src/gui_screens.c:202:16:GUI_PointInButton	16	static
+../Core/Src/gui_screens.c:223:13:GUI_DrawHomeScreen	8	static
+../Core/Src/gui_screens.c:233:13:GUI_DrawGreatScreen	8	static
+../Core/Src/gui_screens.c:242:13:GUI_DrawBadScreen	8	static
+../Core/Src/gui_screens.c:251:13:GUI_DrawCurrentScreen	8	static
+../Core/Src/gui_screens.c:274:13:GUI_GotoScreen	16	static
+../Core/Src/gui_screens.c:284:6:GUI_Init	8	static
+../Core/Src/gui_screens.c:292:6:GUI_Task	16	static

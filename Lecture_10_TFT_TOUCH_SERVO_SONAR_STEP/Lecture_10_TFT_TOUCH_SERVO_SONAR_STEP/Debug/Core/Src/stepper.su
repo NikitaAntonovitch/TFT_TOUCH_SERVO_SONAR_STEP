@@ -1,0 +1,5 @@
+../Core/Src/stepper.c:18:13:Stepper_Write	16	static
+../Core/Src/stepper.c:32:6:Stepper_Init	8	static
+../Core/Src/stepper.c:36:6:Stepper_SetDelayMs	16	static
+../Core/Src/stepper.c:44:6:Stepper_Move	24	static
+../Core/Src/stepper.c:63:6:Stepper_Off	8	static
